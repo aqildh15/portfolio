@@ -108,7 +108,7 @@ function App() {
       </section>
 
       <footer className="footer">
-        <p>📧 your.email@email.com</p>
+        <p>📧 aqilhakim21@gmail.com</p>
         <p>Available for Remote & On-site Opportunities</p>
       </footer>
     </div>
